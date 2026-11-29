@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026-10-23",
+  "catalog_version": "2026-11-29",
   "items": [
     {
       "id": "model_llama_31_8b_instruct",
@@ -274,6 +274,23 @@
       ],
       "discovered": true,
       "gated": false
+    },
+    {
+      "id": "model_deepseek_coder_6_7b_instruct",
+      "name": "deepseek-coder-6.7b-instruct",
+      "canonical_identifier": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "family": "deepseek",
+      "params_b": 6.7,
+      "model_type": "instruct",
+      "license": "other",
+      "kv_gb_per_1k_ctx": 0.4,
+      "notes": "Auto-discovered from HuggingFace (55,442 downloads). kv_gb_per_1k_ctx heuristic: round(0.06 * params_b, 2).",
+      "sources": [
+        "https://huggingface.co/deepseek-ai/deepseek-coder-6.7b-instruct",
+        "heuristic: kv_gb_per_1k_ctx = round(0.06 * params_b, 2)"
+      ],
+      "gated": false,
+      "discovered": true
     },
     {
       "id": "model_deepseek_coder_7b_instruct_v1_5",
@@ -735,6 +752,23 @@
       "discovered": true
     },
     {
+      "id": "model_gemma_7b",
+      "name": "gemma-7b",
+      "canonical_identifier": "google/gemma-7b",
+      "family": "gemma",
+      "params_b": 7.0,
+      "model_type": "base",
+      "license": "gemma",
+      "kv_gb_per_1k_ctx": 0.42,
+      "notes": "Auto-discovered from HuggingFace (109,799 downloads). Gated repo: license acceptance required to download weights. kv_gb_per_1k_ctx heuristic: round(0.06 * params_b, 2).",
+      "sources": [
+        "https://huggingface.co/google/gemma-7b",
+        "heuristic: kv_gb_per_1k_ctx = round(0.06 * params_b, 2)"
+      ],
+      "gated": true,
+      "discovered": true
+    },
+    {
       "id": "model_llama_2_13b_chat_hf",
       "name": "Llama-2-13b-chat-hf",
       "canonical_identifier": "meta-llama/Llama-2-13b-chat-hf",
@@ -882,6 +916,23 @@
       "notes": "Auto-discovered from HuggingFace (93,579 downloads). Gated repo: license acceptance required to download weights. kv_gb_per_1k_ctx heuristic: round(0.06 * params_b, 2).",
       "sources": [
         "https://huggingface.co/meta-llama/Meta-Llama-3-70B",
+        "heuristic: kv_gb_per_1k_ctx = round(0.06 * params_b, 2)"
+      ],
+      "gated": true,
+      "discovered": true
+    },
+    {
+      "id": "model_meta_llama_3_70b_instruct",
+      "name": "Meta-Llama-3-70B-Instruct",
+      "canonical_identifier": "meta-llama/Meta-Llama-3-70B-Instruct",
+      "family": "llama",
+      "params_b": 70.0,
+      "model_type": "instruct",
+      "license": "llama3",
+      "kv_gb_per_1k_ctx": 4.2,
+      "notes": "Auto-discovered from HuggingFace (51,606 downloads). Gated repo: license acceptance required to download weights. kv_gb_per_1k_ctx heuristic: round(0.06 * params_b, 2).",
+      "sources": [
+        "https://huggingface.co/meta-llama/Meta-Llama-3-70B-Instruct",
         "heuristic: kv_gb_per_1k_ctx = round(0.06 * params_b, 2)"
       ],
       "gated": true,
@@ -1109,6 +1160,23 @@
       "gated": false
     },
     {
+      "id": "model_qwen2_5_0_5b_instruct_gguf",
+      "name": "Qwen2.5-0.5B-Instruct-GGUF",
+      "canonical_identifier": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "family": "qwen",
+      "params_b": 0.5,
+      "model_type": "instruct",
+      "license": "apache-2.0",
+      "kv_gb_per_1k_ctx": 0.03,
+      "notes": "Auto-discovered from HuggingFace (559,146 downloads). kv_gb_per_1k_ctx heuristic: round(0.06 * params_b, 2).",
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+        "heuristic: kv_gb_per_1k_ctx = round(0.06 * params_b, 2)"
+      ],
+      "gated": false,
+      "discovered": true
+    },
+    {
       "id": "model_qwen2_5_1_5b",
       "name": "Qwen2.5-1.5B",
       "canonical_identifier": "Qwen/Qwen2.5-1.5B",
@@ -1143,6 +1211,23 @@
       "gated": false
     },
     {
+      "id": "model_qwen2_5_1_5b_instruct_gguf",
+      "name": "Qwen2.5-1.5B-Instruct-GGUF",
+      "canonical_identifier": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "family": "qwen",
+      "params_b": 1.5,
+      "model_type": "instruct",
+      "license": "apache-2.0",
+      "kv_gb_per_1k_ctx": 0.09,
+      "notes": "Auto-discovered from HuggingFace (800,931 downloads). kv_gb_per_1k_ctx heuristic: round(0.06 * params_b, 2).",
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+        "heuristic: kv_gb_per_1k_ctx = round(0.06 * params_b, 2)"
+      ],
+      "gated": false,
+      "discovered": true
+    },
+    {
       "id": "model_qwen2_5_32b_instruct",
       "name": "Qwen2.5-32B-Instruct",
       "canonical_identifier": "Qwen/Qwen2.5-32B-Instruct",
@@ -1160,6 +1245,23 @@
       "gated": false
     },
     {
+      "id": "model_qwen2_5_3b_instruct_gguf",
+      "name": "Qwen2.5-3B-Instruct-GGUF",
+      "canonical_identifier": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+      "family": "qwen",
+      "params_b": 3.0,
+      "model_type": "instruct",
+      "license": "other",
+      "kv_gb_per_1k_ctx": 0.18,
+      "notes": "Auto-discovered from HuggingFace (388,936 downloads). kv_gb_per_1k_ctx heuristic: round(0.06 * params_b, 2).",
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF",
+        "heuristic: kv_gb_per_1k_ctx = round(0.06 * params_b, 2)"
+      ],
+      "gated": false,
+      "discovered": true
+    },
+    {
       "id": "model_qwen2_5_7b",
       "name": "Qwen2.5-7B",
       "canonical_identifier": "Qwen/Qwen2.5-7B",
@@ -1175,6 +1277,23 @@
       ],
       "discovered": true,
       "gated": false
+    },
+    {
+      "id": "model_qwen2_5_7b_instruct_gguf",
+      "name": "Qwen2.5-7B-Instruct-GGUF",
+      "canonical_identifier": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "family": "qwen",
+      "params_b": 7.0,
+      "model_type": "instruct",
+      "license": "apache-2.0",
+      "kv_gb_per_1k_ctx": 0.42,
+      "notes": "Auto-discovered from HuggingFace (369,216 downloads). kv_gb_per_1k_ctx heuristic: round(0.06 * params_b, 2).",
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF",
+        "heuristic: kv_gb_per_1k_ctx = round(0.06 * params_b, 2)"
+      ],
+      "gated": false,
+      "discovered": true
     },
     {
       "id": "model_qwen2_5_coder_14b_instruct",
@@ -1279,6 +1398,23 @@
       "gated": false
     },
     {
+      "id": "model_qwen2_5_coder_7b_instruct_gguf",
+      "name": "Qwen2.5-Coder-7B-Instruct-GGUF",
+      "canonical_identifier": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+      "family": "qwen",
+      "params_b": 7.0,
+      "model_type": "instruct",
+      "license": "apache-2.0",
+      "kv_gb_per_1k_ctx": 0.42,
+      "notes": "Auto-discovered from HuggingFace (548,219 downloads). kv_gb_per_1k_ctx heuristic: round(0.06 * params_b, 2).",
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+        "heuristic: kv_gb_per_1k_ctx = round(0.06 * params_b, 2)"
+      ],
+      "gated": false,
+      "discovered": true
+    },
+    {
       "id": "model_qwen3_0_6b",
       "name": "Qwen3-0.6B",
       "canonical_identifier": "Qwen/Qwen3-0.6B",
@@ -1328,6 +1464,23 @@
       ],
       "discovered": true,
       "gated": false
+    },
+    {
+      "id": "model_qwen3_14b_gguf",
+      "name": "Qwen3-14B-GGUF",
+      "canonical_identifier": "Qwen/Qwen3-14B-GGUF",
+      "family": "qwen",
+      "params_b": 14.0,
+      "model_type": "base",
+      "license": "apache-2.0",
+      "kv_gb_per_1k_ctx": 0.84,
+      "notes": "Auto-discovered from HuggingFace (438,614 downloads). kv_gb_per_1k_ctx heuristic: round(0.06 * params_b, 2).",
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen3-14B-GGUF",
+        "heuristic: kv_gb_per_1k_ctx = round(0.06 * params_b, 2)"
+      ],
+      "gated": false,
+      "discovered": true
     },
     {
       "id": "model_qwen3_1_7b",
